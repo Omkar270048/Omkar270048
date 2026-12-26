@@ -7,7 +7,7 @@
   📍 Mumbai, India
   <br/>
   
-  [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-omkarkamat.web.app-5540af?style=for-the-badge&logo=google-chrome&logoColor=white)](https://omkarkamat.web.app/)
+  [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-omkarkamat.goignoto.in-5540af?style=for-the-badge&logo=google-chrome&logoColor=white)](https://omkarkamat.goignoto.in/)
   [![GitHub](https://img.shields.io/badge/💻_GitHub-Omkar270048-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Omkar270048)
   [![LinkedIn](https://img.shields.io/badge/🔗_LinkedIn-Omkar_Kamat-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/omkar-kamat)
   [![Email](https://img.shields.io/badge/📧_Email-kamatdpratibha18@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamatdpratibha18@gmail.com)
