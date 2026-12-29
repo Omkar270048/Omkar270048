@@ -2,7 +2,7 @@
   
   # 🚀 Omkar Kamat
   
-  ### Full-Stack Developer | Android Developer | Problem Solver
+  ### Full-Stack Developer | Python | React-JS | SQL | Problem Solver
   
   📍 Mumbai, India
   <br/>
